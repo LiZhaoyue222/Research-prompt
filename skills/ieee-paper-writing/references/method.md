@@ -9,6 +9,11 @@
 - `Throughout this work, we assume that <assumption>.`
 - `Under this assumption, <task> can be formulated as <problem>.`
 
+从一般定义缩小到本文设定时，先说哪些信息可用，再说哪些信息在何时不可用。
+
+- `In the special case of <setting>, only <subset> is available for <stage>, i.e., <formal restriction>.`
+- `Information about <quantity> remains unavailable throughout <stage>.`
+
 ## Overall Framework
 
 引图 → 拆分阶段 → 交代输入输出
@@ -19,6 +24,15 @@
 - `The resulting <output> is then fed into <module> for <purpose>.`
 - `During inference, only <components> are retained to <action>.`
 
+### 数据准备与表征
+
+处理顺序 → 参数作用 → 输出含义
+
+- `To prepare <input> for <task>, we first <step A>, then <step B>, and finally <step C>.`
+- `By varying <parameter>, <method> captures <property A> at <scale A> and <property B> at <scale B>.`
+- `The resulting matrix has one row per <entity> and one column per <attribute>.`
+- `Each <item> is assigned <label> according to <criterion>.`
+
 ## 模块首段
 
 目的 → 手段 → 起作用的方式 → 引出定义
@@ -28,6 +42,8 @@
 | 缓解问题 | `To mitigate <problem>, <module> is employed to <action>.` |
 | 获取目标量 | `To obtain <quantity>, we apply <operation> to <input>.` |
 | 解释实现方式 | `<Module> achieves <objective> by <verb-ing> <object>.` |
+| 强调选择性 | `<Module> adjusts <quantity> by emphasizing <A> and suppressing <B>.` |
+| 说明输出含义 | `<Module> outputs a vector, with each entry representing <quantity>.` |
 | 说明不变性质 | `Regardless of <factor>, <mechanism> ensures <property> by <verb-ing> <object>.` |
 | 交代比例关系 | `Each <item> is assigned a <quantity> that is inversely proportional to <measure>.` |
 | 引出定义 | `We use <quantity>, as defined below, to <purpose>.` |
@@ -56,8 +72,10 @@
 
 - 定义新量用 `<Quantity> is defined as follows.`
 - 紧接公式用 `The resulting <quantity> is given by`
+- 交代维度用 `Given a batch of <N> samples, each with <d> features, <module> computes <quantity> for each <unit> independently.`
 - 解释符号用 `where <symbol> denotes the number of <items> belonging to <group>.`
 - 按序对应多个量用 `Here, <x> and <y> denote <A> and <B>, respectively.`
+- 定义索引集用 `Here, <S> denotes the set of indices satisfying <condition>, and |S| denotes its cardinality.`
 - 联系前式用 `Substituting (<i>) into (<j>) yields <expression>.`
 - 解释变化用 `It follows from (<n>) that <quantity> decreases as <factor> increases.`
 
@@ -68,6 +86,16 @@
 约束对象 → 惩罚机制 → 联合目标 → 参数更新
 
 - `To encourage <property>, we introduce a loss term that penalizes <behavior>.`
+- `Since <operation> already accounts for <factor>, we use <criterion> without additional <adjustment>.`
+- `<Term> serves as a regularizer that encourages <property A> while discouraging <property B>.`
 - `The overall objective is obtained by combining <terms> with weights <coefficients>.`
 - `The coefficient <symbol> controls the relative contribution of <term>.`
 - `We minimize <objective> with respect to <parameters> while keeping <others> fixed.`
+
+### 分阶段训练
+
+初始化 → 预训练 → 联合更新 → 部署
+
+- `We initialize <parameters> to <value> and update them according to <rule>.`
+- `We first pretrain <components> for <n> epochs and then jointly optimize <all components> for the remaining <m> epochs.`
+- `Once training is complete, <component> is applied directly to <input> without further adaptation.`
