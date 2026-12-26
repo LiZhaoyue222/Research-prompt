@@ -33,6 +33,29 @@
 - `The resulting matrix has one row per <entity> and one column per <attribute>.`
 - `Each <item> is assigned <label> according to <criterion>.`
 
+## 关键设计的选型理由
+
+任务要求 → 分项论证 → 必要时展开子项 → 回扣决策。先解释技术特性为什么有用，再进入公式。可用如下句群组成一个自然段。
+
+- 提出要求用 `For <task>, <requirement A> and <requirement B> must both be met.`
+- 引出候选用 `<Method> is considered for two reasons.`
+- 第一层理由用 `1) By <verb-ing>, <method> preserves <property>, which is needed to <goal A>.`
+- 第二层理由用 `2) <Cost> can be reduced because <operation> is performed only when <condition>.`
+- 若第二点含两个独立来源，可改用 `2) The reduction in <cost> stems from (i) <mechanism B1> and (ii) <mechanism B2>.`
+- 收束用 `For these reasons, <method> is selected as <role> in <stage>.`
+
+若两项理由相互补充，优先用编号或 First 和 Second。若两方面存在权衡，可用 On the one hand 和 On the other hand，结尾说明哪个约束决定了选择。
+
+## 已有方法与本文设计
+
+| 情况 | 推荐写法 |
+|---|---|
+| 直接沿用 | `Following <citation>, <operation> is applied to <input> to obtain <output>.` 若仅复用公式，可在公式前写 `The definition of <quantity> is taken from <citation>.` |
+| 局部改进 | `The <component> of <citation> is retained, but <original operation> is replaced with <new operation> to <purpose>.` 后文重点解释差异与影响。 |
+| 原创设计 | `To address <limitation>, <mechanism> is introduced. Its design is motivated by <observation>.` 接着展开原理、计算步骤及关键设计依据。 |
+
+将 `<citation>` 换成真实引文。改写公式或变更记号时交代改动，保留出处。
+
 ## 模块首段
 
 目的 → 手段 → 起作用的方式 → 引出定义

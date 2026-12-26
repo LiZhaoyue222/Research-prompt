@@ -1,5 +1,14 @@
 # 实验与讨论
 
+## 从方法到实验，从结果到讨论
+
+方法末尾明确设计预期，实验开头把预期转成可检验的问题。主结果留下待解释的现象，再由消融或讨论承接。
+
+- 方法收尾用 `<Component> is designed to preserve <property> under <condition>.`
+- 实验开篇用 `To assess whether <property> is preserved under <condition>, <metric> is measured across <settings>.`
+- 主结果转消融用 `The overall comparison leaves the contribution of <component> unclear.` 接 `To isolate this contribution, <component> is removed while <controls> are held fixed.`
+- 结果转讨论用 `The largest discrepancy is observed under <condition>.` 接 `One possible explanation for this discrepancy is <hypothesis>.`
+
 ## Experimental Settings
 
 实验目的 → 任务构造 → 对照条件 → 评价指标

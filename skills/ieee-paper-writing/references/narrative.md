@@ -44,6 +44,28 @@
 - `Previous studies have largely examined <factor A> and <factor B> in isolation.`
 - `How these factors jointly affect <outcome> in <setting> remains poorly understood.`
 
+### 综述段末与下一段首句
+
+先确定下一段讨论什么，再选择过渡方式。末句中的限制应当成为下一段的起点。
+
+| 衔接方向 | 上段末句 | 下段首句 |
+|---|---|---|
+| 从共同前提转向另一类方法 | `These approaches rely on <assumption>, which may fail under <condition>.` | `To relax this assumption, <alternative> has been explored in <studies>.` |
+| 从已有改进转向剩余难点 | `Although <issue A> has been addressed, <issue B> remains unresolved when <condition>.` | `Under this condition, <issue B> arises because <mechanism>.` |
+| 从分散研究转向联合问题 | `Taken together, these findings leave open how <A> and <B> interact under <condition>.` | `When <A> and <B> occur together, <consequence>.` |
+
+### 方法前的挑战段
+
+在最后一个综述段之后、方法名称首次出现之前，先用一个自然段列出挑战。各点写到可被检验的后果。随后在贡献段沿用相同关键词和顺序，不重复整段背景。
+
+`Three challenges remain in <setting>. 1) Under <condition A>, <limitation A> leads to <consequence A>. 2) When <condition B>, <quantity B> cannot be reliably estimated because <reason B>. 3) The need to <goal C> is constrained by <constraint C>, making it difficult to <action C>.`
+
+贡献段可逐项承接。以下句架按实际材料选用，编号与挑战同步调整。
+
+1) `To mitigate <limitation A>, <mechanism A> is introduced to <action A>.`
+2) `To improve the estimation of <quantity B>, <estimator B> is developed based on <principle B>.`
+3) `To meet <constraint C>, <operation C> is reformulated so that <requirement C> is satisfied.`
+
 ### 方法概述与贡献段
 
 回应缺口 → 展开机制 → 分项说明贡献
