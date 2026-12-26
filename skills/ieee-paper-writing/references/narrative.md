@@ -1,44 +1,65 @@
-# 从工程问题到贡献
+# 摘要、引言、相关工作与结论
 
-## Abstract 与 Index Terms（第 1 页）
+## Abstract
 
-一段内依次交代任务、已有办法的盲点、使盲点变得重要的现实条件、核心方案、关键机制和验证范围。原文先写域不变性与类别可分性的落差，再引入不平衡与分布变化的叠加。仿写时抓住自己论文中最具体的矛盾。
+任务目标 → 现有不足 → 方法与机制 → 验证结果
 
-- 定义目标用 `<Task> aims to <action> under <constraint>.`
-- 承认已有进展后限定缺口用 `Although <approach> reduces <error>, it can obscure <signal> when <condition>.`
-- 引出方案用 `To address this limitation, we introduce <method>, which <operation>.` 第二个模块若依赖第一个，改用 `The resulting <output> is then used to <purpose>.`
-- 收尾用 `Across <scope>, <method> improved <metric> from <a> to <b> relative to <baseline>.` 没有结果时标明摘要仍缺验证，避免用 extensive experiments 代替数据。
-
-示例（假设数据）：
-
-> Early fault detection requires distinguishing short transients from changes in shaft speed. Although temporal averaging suppresses noise, it can also attenuate brief fault impulses. We introduce a two-branch detector that estimates the background level over long windows and scores impulses over short windows. On three held-out machines, the detector achieved a mean recall of 86%, compared with 81% for a single-window detector at the same false alarm rate.
-
-关键词选能检索到工作的任务名、核心机制和应用对象。此例可选 fault detection, transient analysis, rotating machinery。
-
-## Introduction 与 Related Work（第 1–2 页，I）
-
-原文将综述嵌入引言。沿用这一布局时，每组文献段都要留下一个具体问题。若用户有独立 Related Work，在引言保留关键分歧，把方法分类、代表作和假设比较移到综述。
-
-| 段落职责 | 句架与衔接 |
+| 作用 | 英文句架 |
 |---|---|
-| 从场景缩到任务 | `In <setting>, <decision> depends on <measurement>.` 接 `In practice, however, <constraint>.` 指出哪个部署条件改变了问题。 |
-| 按解决机制组织前人工作 | `Existing approaches address <problem> through <A> or <B>.` 接 `For instance, <authors> used <operation> to <purpose>.` 每条路线配可核实引用。 |
-| 从共同前提转向不足 | `These approaches assume that <premise>. This assumption may fail when <condition>, leading to <failure>.` 只概括所引工作。 |
-| 把缺口变成设计要求 | `Even when <A> is controlled, <B> can still <consequence>.` 接 `A detector must therefore <goal 1> while retaining <property 2>.` 两项目标应能在实验里分别检查。 |
-| 提出方法并预告验证 | `To meet both requirements, we develop <method>. Specifically, <module> ... . We evaluate <claim> by <comparison>.` |
+| 定义任务 | `<Task> aims to <objective> under <conditions>.` |
+| 转入不足 | `Although <approach> has improved <aspect>, it remains difficult to <objective> when <condition>.` |
+| 叠加困难 | `This challenge is further compounded by <factor>.` |
+| 提出方法 | `To address these challenges, we propose <method>, which <operation>.` |
+| 概括机制 | `By integrating <A> with <B>, the proposed method enables <capability>.` |
+| 概括结果 | `Across <settings>, <method> achieved <result> compared with <baseline>.` |
 
-示例，展示如何从前提走到下一段的模块设计（正式稿需给已有方法补对应文献）：
+## Introduction
 
-> A fixed threshold can separate fault impulses from background vibration when the noise level remains stable. In practice, however, the background amplitude varies with shaft speed. A threshold calibrated at low speed may therefore trigger frequent false alarms at higher speeds. Simply raising the threshold can suppress weak fault impulses as well.
->
-> To accommodate changes in background amplitude while retaining short impulses, we estimate the local noise level over a longer interval than the one used for detection. The resulting estimate sets the threshold for each detection window.
+### 背景段
 
-贡献项沿用原文“整体方案、关键机制、验证范围”的分工，避免三次重复提出模型。可分别写 `We formulate <task> under <constraint>.`、`We design <operation> that links <input> to <output>.`、`We quantify <effect> by comparing <variants> under <protocol>.` 若问题定义是常规设定，就直接从方法贡献开始。只有文献覆盖充分时才主张 first。
+应用背景 → 任务价值 → 现实约束
 
-## Conclusion（第 12 页，V）
+- `With the increasing adoption of <technology>, <task> has become central to <application>.`
+- `The ability to <action> is particularly important for <application>, where <reason>.`
+- `In practice, however, <constraint> often limits <capability>.`
 
-回到引言承诺的任务，用过去时概括做了什么，挑最能回应问题的发现，再给适用边界和可检验的下一步。原文在主实验后回扣扩展场景。只有确实做过扩展验证才加这句。
+### 研究缺口段
 
-> We developed a two-branch detector for short fault impulses under varying shaft speeds. At a matched false alarm rate, the detector improved mean recall by 5 percentage points on three held-out machines. All tests used a fixed sensor position. Future work will examine whether the same thresholding rule transfers across mounting positions.
+已有进展 → 隐含前提 → 前提失效的后果 → 研究问题
 
-若用户没有指定后续计划，可用 `Whether <finding> extends to <untested setting> remains open.` 避免替作者承诺未来工作。
+- `Recent advances in <area> have made it possible to <action>.`
+- `Many of these approaches rely on the assumption that <premise>.`
+- `This assumption may no longer hold when <condition>, leading to <consequence>.`
+- `Even when <issue A> is addressed, <issue B> can still <effect>.`
+- `It therefore remains unclear how to <goal A> while preserving <property B>.`
+
+### 方法概述与贡献段
+
+回应缺口 → 展开机制 → 分项说明贡献
+
+- `Motivated by these observations, we develop <method> for <task>.`
+- `Specifically, <component> is designed to <purpose>, whereas <component> focuses on <other purpose>.`
+- `The main contributions of this work are summarized below.`
+- 问题定义用 `We formulate <task> as <problem> subject to <constraints>.`
+- 方法创新用 `We introduce <mechanism> that <operation>, thereby enabling <capability>.`
+- 实验贡献用 `We quantify the effect of <factor> on <outcome> across <settings>.`
+
+## Related Work
+
+分类依据 → 代表工作 → 路线差异 → 共同局限
+
+- `Existing approaches can be grouped according to how they <operation>.`
+- `For instance, <authors> employed <technique> to <purpose>.`
+- `Building on this idea, <authors> extended <method> to <setting>.`
+- `While the former relies on <A>, the latter uses <B> to <purpose>.`
+- `Despite their differences, both approaches require <condition>, which limits their applicability to <setting>.`
+
+## Conclusion
+
+回顾工作 → 总结发现 → 界定范围 → 提出后续问题
+
+- `In this work, we developed <method> to <objective>.`
+- `The results showed that <finding>, particularly under <condition>.`
+- `Further analysis revealed that <factor> had a greater effect on <A> than on <B>.`
+- `Whether these findings extend to <untested setting> remains an open question.`
+- `Future work will investigate how <factor> affects <outcome>.`
