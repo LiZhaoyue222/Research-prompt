@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE 论文写作"
+  short_description: "按章节组织 IEEE 工程论文的英文段落、公式说明与实验分析"
+  default_prompt: "Use $ieee-paper-writing to turn my notes into an IEEE-style English manuscript section while preserving the evidence and notation."
